@@ -113,6 +113,7 @@
 #### 视频处理
 
 - 【Spikes Studio】[https://spikes.studio/](https://spikes.studio/)
+- 【LobbyClip：将两张照片制作成双人短视频，视频付费并提供限时段一次试用；图片排版预览和 PNG 下载免费】[https://www.lobbyclip.com/zh/](https://www.lobbyclip.com/zh/)
 
 #### 图像处理
 
